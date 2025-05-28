@@ -1,28 +1,34 @@
 # Weather-App2
 
-A simple weather app built with React and Vite.
-
-## Features
-
-- Search weather by city name
-- Shows temperature, humidity, wind, and more
-- Powered by the OpenWeatherMap API
-
-## Getting Started
-
-1. Clone this repository
-2. Install dependencies with `npm install`
-3. Run the app with `npm run dev`
+A beautiful and simple weather app built with **React** and **Vite**.  
+Search for any city to get current weather details including temperature, humidity, wind speed, and more—powered by the [OpenWeatherMap API](https://openweathermap.org/api).
 
 ---
 
-## About the Stack
+## 🚀 Features
 
-This project uses [React](https://react.dev/) + [Vite](https://vitejs.dev/) for fast development and optimized builds.
+- 🌍 Search weather by city name
+- 🌡️ Displays temperature, weather description, humidity, wind speed, "feels like", and visibility
+- 🔄 Loading spinner and error messages for smooth user experience
+- 📱 Responsive and modern UI
 
-Currently, two official plugins are available for React in Vite:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Getting Started
 
-If you want to expand the ESLint configuration, check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io).
+1. **Clone the repository:**
+
+2. **Install dependencies:**
+
+3. **Get your OpenWeatherMap API Key:**
+- Sign up at [OpenWeatherMap](https://openweathermap.org/api)
+- Go to your account and copy your API key
+
+4. **Configure your API Key:**
+- Open `src/App.jsx`
+- Replace the value of `apiKey` with your own API key:
+  ```
+  const apiKey = "YOUR_API_KEY_HERE";
+  ```
+
+5. **Start the app:**
